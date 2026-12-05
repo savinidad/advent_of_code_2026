@@ -7,8 +7,9 @@ class Farming():
     # two layers:  one method calculates any pair of stops, distance tween
     # top method traverses list of stops and adds up segments
     def day2(self):
-        stops = input("what are your stops:").strip()
-        return self.dist_stops(stops)
+        from puzzle_input import day2
+        # stops = input("what are your stops:").strip()
+        print(f"Distance for day2.1 is {self.dist_stops(day2)}")
 
     def dist_stops(self, stops):
         dist = 0
@@ -30,3 +31,4 @@ class Farming():
 # Main
 if __name__ == "__main__":
     f = Farming()
+    f.day2()
